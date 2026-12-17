@@ -1,0 +1,4 @@
+Git quick start
+git status shows the current state of the working directory and staging area.
+git add stages selected chnages for the next commit.
+git commit records the staged changes in the repository history.
